@@ -1,0 +1,71 @@
+{
+  "source": "C:\\Users\\iroen\\OneDrive\\Documents\\Projects\\PLUTO_Phaser\\PLUTO_SDR_Beam_former\\wifi_beamformer\\results\\angle_spectrum_20260922T123556_737478Z",
+  "frequency_hz": 2412000000.0,
+  "ideal_broadside_alias_angles_deg": [
+    -83.89922720879832,
+    -48.22376369847321,
+    -29.812829458489762,
+    -14.393743968931869,
+    0.0,
+    14.393743968931869,
+    29.812829458489762,
+    48.22376369847321,
+    83.89922720879832
+  ],
+  "identical_commands_deg": [
+    90,
+    90
+  ],
+  "same_command_measurements": [
+    {
+      "nominal_angle_deg": -90.0,
+      "power_db_counts2": 7.981119602812326
+    },
+    {
+      "nominal_angle_deg": -89.0,
+      "power_db_counts2": 29.27828509310843
+    },
+    {
+      "nominal_angle_deg": -88.0,
+      "power_db_counts2": 3.972240953820722
+    },
+    {
+      "nominal_angle_deg": -87.0,
+      "power_db_counts2": 37.79799525865088
+    },
+    {
+      "nominal_angle_deg": -86.0,
+      "power_db_counts2": 6.10563901668154
+    },
+    {
+      "nominal_angle_deg": -85.0,
+      "power_db_counts2": 29.517332006923603
+    },
+    {
+      "nominal_angle_deg": -30.0,
+      "power_db_counts2": 29.702182517942255
+    },
+    {
+      "nominal_angle_deg": 14.0,
+      "power_db_counts2": 10.29625289190811
+    },
+    {
+      "nominal_angle_deg": 48.0,
+      "power_db_counts2": 15.603417067726738
+    },
+    {
+      "nominal_angle_deg": 81.0,
+      "power_db_counts2": 12.148300111466915
+    },
+    {
+      "nominal_angle_deg": 82.0,
+      "power_db_counts2": 4.550075228494688
+    },
+    {
+      "nominal_angle_deg": 83.0,
+      "power_db_counts2": 3.9580168428583433
+    }
+  ],
+  "same_command_range_db": 33.83997841579254,
+  "ideal_half_power_beamwidth_5p8cm_deg": 64.78844516911224
+}

@@ -1,0 +1,234 @@
+{
+  "source": "C:\\Users\\iroen\\OneDrive\\Documents\\Projects\\PLUTO_Phaser\\PLUTO_SDR_Beam_former\\reports\\phase_frequency_sweep_20260727\\phase_error_all_points.csv",
+  "sha256": "c09135d22db26b3e2d12aa00cb81bdf05cf2125a5d6bf529fdfc5706e37f179d",
+  "frequency_hz": 2412000000.0,
+  "method": "2.4/2.5 GHz linear interpolation of unwrapped magnitudes; negative RF sign; each CH zero normalized",
+  "calibration_conditions": "2026-07-27, external supply, ATT0, both LNA ON; current internal supply/ATT15 unverified transfer",
+  "absolute_path_phase_calibrated": false,
+  "states": [
+    {
+      "channel": 1,
+      "code": 0,
+      "command_deg": 0.0,
+      "rf_phase_deg": -0.0,
+      "historical_amplitude_delta_db": 0.0
+    },
+    {
+      "channel": 1,
+      "code": 1,
+      "command_deg": 22.5,
+      "rf_phase_deg": -20.08536,
+      "historical_amplitude_delta_db": -0.024159999999998974
+    },
+    {
+      "channel": 1,
+      "code": 2,
+      "command_deg": 45.0,
+      "rf_phase_deg": -45.600840000000005,
+      "historical_amplitude_delta_db": 0.1424800000000012
+    },
+    {
+      "channel": 1,
+      "code": 3,
+      "command_deg": 67.5,
+      "rf_phase_deg": -66.188,
+      "historical_amplitude_delta_db": 0.148160000000002
+    },
+    {
+      "channel": 1,
+      "code": 4,
+      "command_deg": 90.0,
+      "rf_phase_deg": -90.87272,
+      "historical_amplitude_delta_db": -0.10483999999999966
+    },
+    {
+      "channel": 1,
+      "code": 5,
+      "command_deg": 112.5,
+      "rf_phase_deg": -113.72624,
+      "historical_amplitude_delta_db": -0.3441599999999996
+    },
+    {
+      "channel": 1,
+      "code": 6,
+      "command_deg": 135.0,
+      "rf_phase_deg": -136.1082,
+      "historical_amplitude_delta_db": -0.6153999999999988
+    },
+    {
+      "channel": 1,
+      "code": 7,
+      "command_deg": 157.5,
+      "rf_phase_deg": -156.92415999999997,
+      "historical_amplitude_delta_db": -0.5749199999999984
+    },
+    {
+      "channel": 1,
+      "code": 8,
+      "command_deg": 180.0,
+      "rf_phase_deg": -177.50223999999997,
+      "historical_amplitude_delta_db": -0.26683999999999886
+    },
+    {
+      "channel": 1,
+      "code": 9,
+      "command_deg": 202.5,
+      "rf_phase_deg": -197.69151999999997,
+      "historical_amplitude_delta_db": -0.2689200000000001
+    },
+    {
+      "channel": 1,
+      "code": 10,
+      "command_deg": 225.0,
+      "rf_phase_deg": -222.90296,
+      "historical_amplitude_delta_db": -0.13275999999999782
+    },
+    {
+      "channel": 1,
+      "code": 11,
+      "command_deg": 247.5,
+      "rf_phase_deg": -243.47012,
+      "historical_amplitude_delta_db": -0.13723999999999875
+    },
+    {
+      "channel": 1,
+      "code": 12,
+      "command_deg": 270.0,
+      "rf_phase_deg": -268.8208,
+      "historical_amplitude_delta_db": -0.4330799999999989
+    },
+    {
+      "channel": 1,
+      "code": 13,
+      "command_deg": 292.5,
+      "rf_phase_deg": -291.18148,
+      "historical_amplitude_delta_db": -0.648199999999999
+    },
+    {
+      "channel": 1,
+      "code": 14,
+      "command_deg": 315.0,
+      "rf_phase_deg": -312.82075999999995,
+      "historical_amplitude_delta_db": -0.925719999999999
+    },
+    {
+      "channel": 1,
+      "code": 15,
+      "command_deg": 337.5,
+      "rf_phase_deg": -333.51307999999995,
+      "historical_amplitude_delta_db": -0.7806399999999993
+    },
+    {
+      "channel": 2,
+      "code": 0,
+      "command_deg": 0.0,
+      "rf_phase_deg": -0.0,
+      "historical_amplitude_delta_db": 0.0
+    },
+    {
+      "channel": 2,
+      "code": 1,
+      "command_deg": 22.5,
+      "rf_phase_deg": -20.2586,
+      "historical_amplitude_delta_db": -0.06152000000000129
+    },
+    {
+      "channel": 2,
+      "code": 2,
+      "command_deg": 45.0,
+      "rf_phase_deg": -45.17468,
+      "historical_amplitude_delta_db": 0.07751999999999797
+    },
+    {
+      "channel": 2,
+      "code": 3,
+      "command_deg": 67.5,
+      "rf_phase_deg": -65.5474,
+      "historical_amplitude_delta_db": 0.08219999999999827
+    },
+    {
+      "channel": 2,
+      "code": 4,
+      "command_deg": 90.0,
+      "rf_phase_deg": -89.4494,
+      "historical_amplitude_delta_db": -0.1600000000000003
+    },
+    {
+      "channel": 2,
+      "code": 5,
+      "command_deg": 112.5,
+      "rf_phase_deg": -112.36596,
+      "historical_amplitude_delta_db": -0.22204000000000007
+    },
+    {
+      "channel": 2,
+      "code": 6,
+      "command_deg": 135.0,
+      "rf_phase_deg": -135.03292000000002,
+      "historical_amplitude_delta_db": -0.4467200000000004
+    },
+    {
+      "channel": 2,
+      "code": 7,
+      "command_deg": 157.5,
+      "rf_phase_deg": -156.64452000000003,
+      "historical_amplitude_delta_db": -0.4181999999999996
+    },
+    {
+      "channel": 2,
+      "code": 8,
+      "command_deg": 180.0,
+      "rf_phase_deg": -177.53208,
+      "historical_amplitude_delta_db": -0.1652000000000011
+    },
+    {
+      "channel": 2,
+      "code": 9,
+      "command_deg": 202.5,
+      "rf_phase_deg": -197.6096,
+      "historical_amplitude_delta_db": -0.21028000000000205
+    },
+    {
+      "channel": 2,
+      "code": 10,
+      "command_deg": 225.0,
+      "rf_phase_deg": -222.45792,
+      "historical_amplitude_delta_db": -0.1567999999999995
+    },
+    {
+      "channel": 2,
+      "code": 11,
+      "command_deg": 247.5,
+      "rf_phase_deg": -243.1998,
+      "historical_amplitude_delta_db": -0.1890399999999994
+    },
+    {
+      "channel": 2,
+      "code": 12,
+      "command_deg": 270.0,
+      "rf_phase_deg": -267.79632,
+      "historical_amplitude_delta_db": -0.5047600000000019
+    },
+    {
+      "channel": 2,
+      "code": 13,
+      "command_deg": 292.5,
+      "rf_phase_deg": -290.13928000000004,
+      "historical_amplitude_delta_db": -0.5758000000000019
+    },
+    {
+      "channel": 2,
+      "code": 14,
+      "command_deg": 315.0,
+      "rf_phase_deg": -311.95748,
+      "historical_amplitude_delta_db": -0.8043200000000023
+    },
+    {
+      "channel": 2,
+      "code": 15,
+      "command_deg": 337.5,
+      "rf_phase_deg": -333.38544,
+      "historical_amplitude_delta_db": -0.6607200000000008
+    }
+  ]
+}
