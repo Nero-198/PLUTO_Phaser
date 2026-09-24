@@ -1,0 +1,4 @@
+numpy>=1.24
+pyadi-iio>=0.0.17
+pyserial>=3.5
+matplotlib>=3.7

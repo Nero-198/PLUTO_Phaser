@@ -1,0 +1,94 @@
+{
+  "collected_utc": "2026-09-24T05:33:59.719863+00:00",
+  "source_session": "C:\\Users\\iroen\\OneDrive\\Documents\\Projects\\PLUTO_Phaser\\PLUTO_SDR_Beam_former\\wifi_beamformer\\results\\live_20260924T051428_493257Z",
+  "configuration": {
+    "average_count": 50,
+    "mode": "pairs",
+    "phase_states": 16,
+    "representative_width_deg": 3,
+    "include_no_angle": false,
+    "center_mhz": 2412,
+    "angle_deg": 0,
+    "angle_step": 10,
+    "spacing_m": 0.05,
+    "samples": 1048576,
+    "port": "COM4",
+    "uri": "usb:2.17.5",
+    "rx_gain": 20,
+    "attenuation_db": 15,
+    "lna": "on",
+    "offset_deg": 0,
+    "simulate": false,
+    "label": "位置A",
+    "include_endfire": true
+  },
+  "selection": {
+    "width_deg": 3.0,
+    "original_settings": 256,
+    "selected_settings": 34,
+    "angle_settings": 32,
+    "angle_bins": 32,
+    "no_angle_available": 48,
+    "no_angle_selected": 0,
+    "endfire_settings": 2
+  },
+  "last_cycle_seconds": 18.078000000008615,
+  "recent_capture_seconds": {
+    "mean": 0.20211543195387896,
+    "median": 0.20153498649597168,
+    "min": 0.19929289817810059,
+    "max": 0.21153807640075684,
+    "count": 340
+  },
+  "recent_frame_period_seconds": {
+    "mean": 0.5328817726236529,
+    "median": 0.5311169624328613,
+    "min": 0.5099220275878906,
+    "max": 0.5639560222625732,
+    "count": 339
+  },
+  "recent_34_point_cycle_estimate_s": 18.1179802692042,
+  "offline_fft_benchmark": [
+    {
+      "samples": 65536,
+      "exposure_ms": 2.62144,
+      "welch_frames": 31,
+      "fft_rebin_seconds": {
+        "mean": 0.003513960004784167,
+        "median": 0.003297500006738119,
+        "min": 0.0032146000012289733,
+        "max": 0.004291400007787161,
+        "count": 5
+      }
+    },
+    {
+      "samples": 262144,
+      "exposure_ms": 10.48576,
+      "welch_frames": 127,
+      "fft_rebin_seconds": {
+        "mean": 0.014151879996643402,
+        "median": 0.013937900002929382,
+        "min": 0.01289879999239929,
+        "max": 0.015621499987901188,
+        "count": 5
+      }
+    },
+    {
+      "samples": 1048576,
+      "exposure_ms": 41.94304,
+      "welch_frames": 511,
+      "fft_rebin_seconds": {
+        "mean": 0.08540442000085022,
+        "median": 0.05726590000267606,
+        "min": 0.053591700008837506,
+        "max": 0.17053209998994134,
+        "count": 5
+      }
+    }
+  ],
+  "notes": [
+    "capture_seconds includes synchronous KEEPALIVE and sdr.rx, not USB-only timing.",
+    "The discard capture, phase commands, buffer destruction, settle, processing and saving are not individually timed by V1 CSV.",
+    "Offline FFT test uses synthetic IQ on this PC; it is not a hardware acquisition benchmark."
+  ]
+}

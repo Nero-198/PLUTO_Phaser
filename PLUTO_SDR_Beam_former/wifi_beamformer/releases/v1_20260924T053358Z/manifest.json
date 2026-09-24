@@ -1,0 +1,182 @@
+{
+  "version": "1",
+  "frozen_utc": "2026-09-24T05:33:59.644219+00:00",
+  "scope": "Host source snapshot plus RX transport and measured phase table. Results, firmware flash, DLLs and Python environment are not bundled.",
+  "files": {
+    "wifi_beamformer/analyze_bursts.py": {
+      "sha256": "87d125da14251ef0408ece7877710c253439247e893e7cc29e1a3de358302a1c",
+      "bytes": 3030
+    },
+    "wifi_beamformer/analyze_calibrated.py": {
+      "sha256": "0224e62a4f378a63c3ebc23f0a76170a4844adca8d91a4c24016fc3cdc2d4c97",
+      "bytes": 4320
+    },
+    "wifi_beamformer/analyze_paths.py": {
+      "sha256": "1e47206bd9e05eff3c28b63749bab62dbe8c07bfe48895c0e701f84798902412",
+      "bytes": 1690
+    },
+    "wifi_beamformer/analyze_runs.py": {
+      "sha256": "fce49418600f61614e7eb3e159c03bf0bd1a37a1fc37e56229bc90786fc1497c",
+      "bytes": 2660
+    },
+    "wifi_beamformer/angle_spectrum.py": {
+      "sha256": "1eacde8dfc9017fbe606b1e8428b1411a12c689cf06feb228452498ef34c23b4",
+      "bytes": 14939
+    },
+    "wifi_beamformer/beamformer.py": {
+      "sha256": "d979bc9e370290e6e7957f0e4866f03348425bd593a284ab51469e29dc1c9372",
+      "bytes": 9257
+    },
+    "wifi_beamformer/build_spectrum_manual.py": {
+      "sha256": "1a978e1a98058f5e0b3fd26b95b742cf54804fe4a5e889ee23cc14c1dd6cd28e",
+      "bytes": 1247
+    },
+    "wifi_beamformer/burst_scan.py": {
+      "sha256": "7a8bf637abe56628e0487ddc9277c535d236fb5aa34e6d730d1b1e78885f9620",
+      "bytes": 3221
+    },
+    "wifi_beamformer/calibrated_scan.py": {
+      "sha256": "2d12949cd6e856f7c4926087a41077d60b244190a56b3aa6305d4df3d6283aae",
+      "bytes": 4275
+    },
+    "wifi_beamformer/core.py": {
+      "sha256": "6ee5b4f6955498649ed1b594e0a91631974798efad04f65d1542b21da4b68004",
+      "bytes": 1933
+    },
+    "wifi_beamformer/GUI_GUIDE.html": {
+      "sha256": "65d8fa5ff8c340d0dd8fdde2f3db3beb0b612d706913957adc8812b588cd469e",
+      "bytes": 23522
+    },
+    "wifi_beamformer/live_engine.py": {
+      "sha256": "67f177c5d9163dd3b1eef77e3bbdfc032fbedbf6b8bfc6531fb85d03ce41a3d2",
+      "bytes": 29372
+    },
+    "wifi_beamformer/live_gui.html": {
+      "sha256": "0823bb97e306b80255b388837c10725f3518298a998609bb414b8513e60c9496",
+      "bytes": 16718
+    },
+    "wifi_beamformer/LIVE_GUI.md": {
+      "sha256": "4850d560e80660e66597d6dec32572446c0b43092b90e72e90e91fb063818ada",
+      "bytes": 22522
+    },
+    "wifi_beamformer/live_gui.py": {
+      "sha256": "04fc38f45ae19a06896135e84d02a10ebd2522158c842a74d6a6eba41d73ec1f",
+      "bytes": 5148
+    },
+    "wifi_beamformer/live_view.js": {
+      "sha256": "8e6f4f485e28e4157be525a786191262748e34930e70e116d21d3d73b788b8cb",
+      "bytes": 22385
+    },
+    "wifi_beamformer/path_check.py": {
+      "sha256": "5847016a3001a8c0f27256483c05a4ecf56d6ea81d3d5c0add9cb4c4f4cd459a",
+      "bytes": 2346
+    },
+    "wifi_beamformer/PHASE_SWEEP.html": {
+      "sha256": "d7539f69db4756d1bf797eab070157a1c2c543f62c14fe497073ae90fc1a9797",
+      "bytes": 10207
+    },
+    "wifi_beamformer/PHASE_SWEEP.md": {
+      "sha256": "895b3ccac710487d638069cd3f2cc3f18285d04a0e71cd1b5edee2dad0f8662a",
+      "bytes": 9854
+    },
+    "wifi_beamformer/phase_table.py": {
+      "sha256": "264017290f6753caa51df59a73a04d0c32eb5cfaaee4f914adfdea2057a0d833",
+      "bytes": 9842
+    },
+    "wifi_beamformer/README.md": {
+      "sha256": "e153bf0eb2ad00b14bd45d10b16939c47274b992fdb74a509800b99afb9bd293",
+      "bytes": 11614
+    },
+    "wifi_beamformer/requirements.txt": {
+      "sha256": "5b2a386ba4b9bd42776eed3973ca16d560f7796c9c5304645ff93217db899dd1",
+      "bytes": 60
+    },
+    "wifi_beamformer/spectrum_math.py": {
+      "sha256": "46bb7189fff665a574f7587902b8f50e0e6365c00ce2f9a2738d68876b01a200",
+      "bytes": 3822
+    },
+    "wifi_beamformer/spectrum_report.py": {
+      "sha256": "903814007def7466d36c4b3cabcdaa815c8d7d9b343e5b40c5b95d22e92cc289",
+      "bytes": 15277
+    },
+    "wifi_beamformer/SPECTRUM_SYSTEM.html": {
+      "sha256": "40d3c7011b347ae4be2f847062f1f9e66ed7c4204a6594936fbf596c824410cc",
+      "bytes": 11555
+    },
+    "wifi_beamformer/SPECTRUM_SYSTEM.md": {
+      "sha256": "5f74dddd7b28b564ead0ed56e4d13d9d662ff4eb6f521b1b09808cd8bd7ef6b8",
+      "bytes": 10071
+    },
+    "wifi_beamformer/Start-GUI.cmd": {
+      "sha256": "da13c534bfa712bb3c867723431cc483b9910a2f71ffe54a981eba3dc40d8924",
+      "bytes": 83
+    },
+    "wifi_beamformer/survey.py": {
+      "sha256": "5a4f0ee48e97a71401a32f0c20d0a4719a164ef44c47f6f202b97013614b9f20",
+      "bytes": 2552
+    },
+    "wifi_beamformer/test_core.py": {
+      "sha256": "e84518ff040ab65c7dc61c0502d806eaa1327b87be0f661854c06f0f377dd5ce",
+      "bytes": 1691
+    },
+    "wifi_beamformer/test_live.py": {
+      "sha256": "36ee5e65d6842278e4ab4ec54d9b6b614429f1c7aea19cfdde256ac700e2c2b4",
+      "bytes": 15036
+    },
+    "wifi_beamformer/test_live_view.cjs": {
+      "sha256": "68be733546eb95d8edde78259fdcff29fb8468f922b24dbefc36679ce6b3ef39",
+      "bytes": 2218
+    },
+    "wifi_beamformer/test_phase_table.py": {
+      "sha256": "c76658bf545ee025599ec61ef236764d7f05751a3d43f1bda1c8325c788035c3",
+      "bytes": 5671
+    },
+    "wifi_beamformer/test_spectrum.py": {
+      "sha256": "fb41ab086de0cebdef1dc120dbe4fc2393737a3bb0e3d516bd40b44135fdd3c7",
+      "bytes": 4226
+    },
+    "wifi_beamformer/tx0_ch1_check.py": {
+      "sha256": "688db4caef08f6c5843938b12e0eaf2d1e8c1420c1ba039c90bd95f167bfd446",
+      "bytes": 5517
+    },
+    "tools/rx1_delay_sum.py": {
+      "sha256": "6f289e082bd87ceeebb9e2c551ddc40db520e9ee560bbdf715feebbbe339bc73",
+      "bytes": 70140
+    },
+    "reports/phase_frequency_sweep_20260727/phase_error_all_points.csv": {
+      "sha256": "c09135d22db26b3e2d12aa00cb81bdf05cf2125a5d6bf529fdfc5706e37f179d",
+      "bytes": 37815
+    }
+  },
+  "python": "3.10.7 (tags/v3.10.7:6cc6b13, Sep  5 2022, 14:08:36) [MSC v.1933 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.2.6",
+    "pyadi-iio": "0.0.21",
+    "pylibiio": "0.25",
+    "pyserial": "3.5",
+    "matplotlib": "3.10.9"
+  },
+  "active_output": "C:\\Users\\iroen\\OneDrive\\Documents\\Projects\\PLUTO_Phaser\\PLUTO_SDR_Beam_former\\wifi_beamformer\\results\\live_20260924T051428_493257Z",
+  "configuration": {
+    "average_count": 50,
+    "mode": "pairs",
+    "phase_states": 16,
+    "representative_width_deg": 3,
+    "include_no_angle": false,
+    "center_mhz": 2412,
+    "angle_deg": 0,
+    "angle_step": 10,
+    "spacing_m": 0.05,
+    "samples": 1048576,
+    "port": "COM4",
+    "uri": "usb:2.17.5",
+    "rx_gain": 20,
+    "attenuation_db": 15,
+    "lna": "on",
+    "offset_deg": 0,
+    "simulate": false,
+    "label": "位置A",
+    "include_endfire": true
+  }
+}
