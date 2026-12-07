@@ -1,0 +1,77 @@
+{
+ "LOW": {
+  "band_MHz": [
+   470.0,
+   550.0
+  ],
+  "range_2stage_deg_min": 405.7,
+  "range_1stage_deg_min": 203.7,
+  "IL_dB_min": 2.25,
+  "IL_dB_max": 7.38,
+  "IL_var_dB_worst": 5.13,
+  "S11_dB_worst": -5.4,
+  "S22_dB_worst": -5.4,
+  "Vbias_for_360deg": [
+   4.25,
+   4.5,
+   5.0,
+   5.25,
+   5.75,
+   6.0,
+   6.5,
+   6.75,
+   6.75
+  ],
+  "MC_range_min_deg": 386.7
+ },
+ "MID": {
+  "band_MHz": [
+   548.0,
+   626.0
+  ],
+  "range_2stage_deg_min": 382.6,
+  "range_1stage_deg_min": 191.3,
+  "IL_dB_min": 2.12,
+  "IL_dB_max": 6.95,
+  "IL_var_dB_worst": 4.83,
+  "S11_dB_worst": -5.5,
+  "S22_dB_worst": -5.5,
+  "Vbias_for_360deg": [
+   4.25,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   7.0,
+   7.75,
+   8.5
+  ],
+  "MC_range_min_deg": 356.2
+ },
+ "HIGH": {
+  "band_MHz": [
+   626.0,
+   710.0
+  ],
+  "range_2stage_deg_min": 379.5,
+  "range_1stage_deg_min": 189.0,
+  "IL_dB_min": 2.2,
+  "IL_dB_max": 4.88,
+  "IL_var_dB_worst": 2.68,
+  "S11_dB_worst": -7.3,
+  "S22_dB_worst": -7.2,
+  "Vbias_for_360deg": [
+   6.75,
+   7.25,
+   8.0,
+   8.5,
+   9.25,
+   9.75,
+   10.0,
+   10.0,
+   9.5
+  ],
+  "MC_range_min_deg": 364.5
+ }
+}

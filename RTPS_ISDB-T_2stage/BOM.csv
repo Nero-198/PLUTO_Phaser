@@ -1,0 +1,19 @@
+Qty,References,Value,Footprint,Part / spec,Suggested MPN,LCSC / source,Function
+1,J1,RF_IN (LO in),SMA_Samtec_SMA-J-P-X-ST-EM1_EdgeMount,"Edge-mount SMA jack, 1.6mm PCB (Samtec SMA-J-P-H-ST-EM1 or generic)",,,
+3,C1 C6 C11,100pF,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,0402 C0G 100pF,0402 C0G 50V 100pF (e.g. Murata GRM1555C1H101JA01D),,DC block / inter-stage DC block
+4,L1 L4 L7 L10,11nH,L_0603_1608Metric_Pad1.05x0.95mm_HandSolder,0603 wirewound,Sunlord SDWL1608C11NJSTF (alt Murata LQW18AN11NG00D),,hybrid 35.4ohm arm
+4,L2 L3 L8 L9,16nH,L_0603_1608Metric_Pad1.05x0.95mm_HandSolder,0603 wirewound,Sunlord SDWL1608C16NJSTF (alt Murata LQW18AN16NG00D),,hybrid 50ohm arm
+4,L5 L6 L11 L12,22nH,L_0603_1608Metric_Pad1.05x0.95mm_HandSolder,0603 wirewound,Sunlord SDWL1608C22NJSTF LCSC C316381 (alt Murata LQW18AN22NG00D),C316381,varactor series L (range extension)
+8,C2 C3 C4 C5 C7 C8 C9 C10,13pF,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,0402 C0G 2%,0402 C0G 50V 13pF +/-2% (e.g. Murata GRM1555C1H130GA01D),,hybrid shunt C
+4,D1 D2 D3 D4,SMV1234-079LF,D_SOD-523,Skyworks SMV1234-079LF,,(Digikey/Mouser; LCSC C151467 often out of stock),"varactor, cathode to RF"
+6,R1 R2 R3 R6 R8 R11,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,0603 1%,,,bias feed (all hybrid nodes share DC) / PWM/DAC RC filter / gain set Rg (G=1+Rf/Rg=4)
+1,J2,RF_OUT (LO out),SMA_Samtec_SMA-J-P-X-ST-EM1_EdgeMount,"Edge-mount SMA jack, 1.6mm PCB",,,
+1,U1,LM358,SOIC-8_3.9x4.9mm_P1.27mm,"LM358DR (SOIC-8), any LM358/LM2904",,e.g. LCSC C7950 (LM358DR2G),"dual op-amp, supply VB=12-16V"
+2,C12 C14,1uF,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,0402 X5R 16V,,,RC filter (fc=16Hz)
+2,R4 R9,100k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,0603 1%,,,pull-down (input open -> 0V)
+2,R5 R10,30k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,0603 1%,,,gain set Rf
+2,R7 R12,1k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,0603 1%,,,op-amp isolation
+2,C13 C15,100nF,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,0402 X7R,,,bias decoupling
+1,C16,100nF,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,0402 X7R 25V,,,VB decoupling
+1,C17,10uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,0805 X5R 25V,,,VB bulk
+1,J3,CTRL,PinHeader_1x05_P2.54mm_Vertical,2.54mm 1x5 pin header,,,1:CTRL1 2:GND 3:VB(12-16V) 4:GND 5:CTRL2
